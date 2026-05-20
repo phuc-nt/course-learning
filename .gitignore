@@ -1,0 +1,22 @@
+# Personal Claude Code setup — không push
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
